@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Suite" parallel = "tests">
+<test name ="ChromeBrowser">
+<parameter name = "browserName" value = "chrome"></parameter>
+<classes>
+<class name = "com.ParameterAnnotation.Annotation"/>
+  
+
+</classes>
+
+     </test>
+     
+     <test name ="FirefoxBrowser">
+<parameter name = "browserName" value = "Firefox"></parameter>
+<classes>
+<class name = "com.ParameterAnnotation.Annotation"/>
+  
+    </classes>
+     </test>
+     
+     
+     <test name ="EdgeBrowserr">
+<parameter name = "browserName" value = "Edge"></parameter>
+<classes>
+<class name = "com.ParameterAnnotation.Annotation"/>
+  
+    </classes>
+     </test>
+     
+     </suite>
+     
+   
